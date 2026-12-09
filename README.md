@@ -16,4 +16,4 @@ Hi, I'm Florence. I DJ in VRChat, I rave a lot, and I lead way too many projects
 - Website: [flrnce.me](https://flrnce.me)
 - DJ sets and VR raves: [youtube.com/@flrnc_vr](https://www.youtube.com/@flrnc_vr)
 
-<sub>Avatar: Lesi by Larens ([@_Larens](https://larensvr.gumroad.com/l/Lesi)).</sub>
+<sub>Avatar art by Larens (@_Larens).</sub>

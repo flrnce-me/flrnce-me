@@ -10,6 +10,7 @@ Hi, I'm Florence. I DJ in VRChat, I rave a lot, and I lead way too many projects
 | **[fracas-obs](https://github.com/flrnce-me/fracas-obs)** | Audio-reactive visuals for OBS, made for DJ sets. Free and open source. |
 | **[b2boip](https://github.com/flrnce-me/b2boip)** | Back to back DJing over the internet, each of you in your own DJ software. Research stage. |
 | **[spectacle-scrolling](https://github.com/flrnce-me/spectacle-scrolling)** | A fork of KDE Spectacle that can capture a scrolling page. Unofficial. |
+| **[Antra, FLRNCE edition](https://github.com/flrnce-me/Antra)** | A fork of [Antra](https://github.com/anandprtp/Antra) with my own work on top: a rebuilt Spotify library tab (folders, sorting, mixes, albums and artists views, local cache), new icons and a theme. Unofficial. |
 
 ## Elsewhere
 
